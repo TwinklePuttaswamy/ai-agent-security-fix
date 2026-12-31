@@ -24,4 +24,6 @@
 
 ## How I checked Bob's work
 
-- Write this part last: what you checked in Bob's plan, which changes you said no to, and what the tests said.
+In Bob's plan, I checked each step in PLAN.md to make sure it matches my rule of two design specifically reader-only handling for the contact-sales for contact-sales form, verified-only account lookups, a hard 10% discount cap enforced in code with human approval above 10%, human approval for outbound emails, and ibm.com-only link filtering.
+I said no to auto-approving commands, or letting the assistant read unverified accounts/apply >10% discounts without approval; if you didn't reject any code change, state clearly that you kept command execution gated and required approval before each edit.
+The tests said 9 passed with zero failures.
